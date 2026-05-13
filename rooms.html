@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title data-key="rooms_page_title">Rooms | Sunday Hotel Saarbrücken Süd</title>
+
+    <meta
+      name="description"
+      data-key="rooms_meta_description"
+      content="Discover comfortable rooms at Sunday Hotel Saarbrücken Süd including Standard Single Rooms, Standard Double Rooms, Twin Rooms, Superior Rooms and Family Rooms."
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="rooms.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@600&family=Lora:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="preloader">
+      <div class="loader"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="logo">
+          <a href="index.html">
+            <img
+              src="images/output-onlinepngtools.png"
+              alt="Sunday Hotel Saarbrücken Süd"
+              data-key-alt="logo_alt"
+            />
+          </a>
+        </div>
+
+        <div class="nav-container">
+          <nav class="main-navigation" aria-label="Main Navigation">
+            <ul class="nav-menu">
+              <li class="has-dropdown">
+                <a href="#" aria-haspopup="true" data-key="nav_about">About</a>
+                <ul class="dropdown-menu">
+                  <li><a href="about.html" data-key="nav_story">Our Story</a></li>
+                  <li><a href="contact.html" data-key="nav_contact">Contact Us</a></li>
+                  <li><a href="gastronomy.html" data-key="nav_gastronomy">Dining</a></li>
+                  <li><a href="tourist-attractions.html" data-key="nav_attractions">Tourist Attractions</a></li>
+                  <li><a href="gallery.html" data-key="nav_gallery">Gallery</a></li>
+                </ul>
+              </li>
+
+              <li class="has-dropdown">
+                <a href="#" aria-haspopup="true" data-key="nav_accommodation">Accommodation</a>
+                <ul class="dropdown-menu">
+                  <li><a href="rooms.html" data-key="nav_hotel">Rooms</a></li>
+                  <!-- <li><a href="Suites.html" data-key="nav_apartments"> Suites</a></li> -->
+                </ul>
+              </li>
+
+          
+              <li><a href="pool.html" data-key="nav_offers">Pool-Area</a></li>
+              <li><a href="group-stay.html" data-key="nav_group_stay">Group Stay</a></li>
+              <li><a href="events.html" data-key="nav_events">Meetings & Events</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="nav-book">
+          <a href="#" class="btn-book" data-key="book_now">Book Now</a>
+          <button id="langToggle" class="lang-btn">DE</button>
+        </div>
+
+        <div class="mobile-menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <section
+      class="hero-section"
+      style="background-image: url('images/Rooms/rooms3.jpg');"
+    >
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1 data-key="rooms_title">Rooms</h1>
+
+        <p data-key="rooms_desc">
+          Comfortable rooms for business, leisure, groups and stopovers.
+        </p>
+
+        <a href="#rooms" class="btn-primary" data-key="rooms_cta">
+          Explore Rooms
+        </a>
+      </div>
+    </section>
+
+    <section class="overview-section">
+      <div class="section-label" data-key="rooms_label">Rooms</div>
+
+      <div class="overview-container">
+        <div class="overview-divider"></div>
+
+        <h2 data-key="rooms_overview_title">Comfortable Stays in Saarbrücken</h2>
+
+        <p data-animate data-key="rooms_overview_desc">
+          Sunday Hotel Saarbrücken Süd offers comfortable rooms designed for
+          practical and relaxing stays. Guests can enjoy comfortable bedding,
+          free Wi-Fi, flat-screen TV, workspace desk, modern bathroom amenities,
+          spacious layouts and selected pet-friendly options.
+        </p>
+
+        <div class="overview-divider"></div>
+      </div>
+    </section>
+
+    <section class="rooms-section" id="rooms">
+      <div class="section-label" data-key="rooms_room_types">Room Types</div>
+
+      <h2 data-key="rooms_choose">Choose Your Room</h2>
+
+      <div class="rooms-filter">
+        <button class="filter-btn active" data-filter="all" data-key="gallery_all">
+          All
+        </button>
+        <button class="filter-btn" data-filter="single" data-key="rooms_single">
+          Single
+        </button>
+        <button class="filter-btn" data-filter="double" data-key="rooms_double">
+          Double
+        </button>
+        <button class="filter-btn" data-filter="twin" data-key="rooms_twin">
+          Twin
+        </button>
+        <button class="filter-btn" data-filter="superior" data-key="rooms_superior">
+          Superior
+        </button>
+        <button class="filter-btn" data-filter="family" data-key="rooms_family">
+          Family
+        </button>
+      </div>
+
+      <div class="rooms-container">
+        <div class="room-card" data-type="single">
+          <img src="images/Rooms/rooms4.jpg" alt="Standard Single Room" />
+
+          <h3 data-key="rooms_room1_title">Standard Single Room</h3>
+
+          <p data-key="rooms_room1_desc">
+            A comfortable room for solo business travellers or stopover guests,
+            with free Wi-Fi, workspace desk and modern bathroom amenities.
+          </p>
+
+          <button class="details-btn" data-room="single" data-key="ta_details">
+            Details
+          </button>
+        </div>
+
+        <div class="room-card" data-type="double">
+          <img src="images/Rooms/rooms8.jpg" alt="Standard Double Room" />
+
+          <h3 data-key="rooms_room2_title">Standard Double Room</h3>
+
+          <p data-key="rooms_room2_desc">
+            A practical and comfortable room for two guests, featuring cosy
+            bedding, flat-screen TV, free Wi-Fi and a relaxed stay experience.
+          </p>
+
+          <button class="details-btn" data-room="double" data-key="ta_details">
+            Details
+          </button>
+        </div>
+
+        <div class="room-card" data-type="twin">
+          <img src="images/Rooms/rooms3.jpg" alt="Twin Room" />
+
+          <h3 data-key="rooms_room3_title">Twin Room</h3>
+
+          <p data-key="rooms_room3_desc">
+            Ideal for colleagues, friends or group travellers, with separate beds,
+            workspace desk, free Wi-Fi and comfortable room layout.
+          </p>
+
+          <button class="details-btn" data-room="twin" data-key="ta_details">
+            Details
+          </button>
+        </div>
+
+        <div class="room-card" data-type="superior">
+          <img src="images/Rooms/rooms1.jpg" alt="Superor Room" />
+
+          <h3 data-key="rooms_room4_title">Superior Room</h3>
+
+          <p data-key="rooms_room4_desc">
+            A more spacious room option offering added comfort for business or
+            leisure stays, with modern amenities and a relaxed atmosphere.
+          </p>
+
+          <button class="details-btn" data-room="superior" data-key="ta_details">
+            Details
+          </button>
+        </div>
+
+        <div class="room-card" data-type="family">
+          <img src="images/Rooms/rooms6.jpg" alt="Family Room" />
+
+          <h3 data-key="rooms_room5_title">Family Room</h3>
+
+          <p data-key="rooms_room5_desc">
+            Spacious accommodation for families, with comfortable bedding,
+            practical layouts, free Wi-Fi and pet-friendly options available.
+          </p>
+
+          <button class="details-btn" data-room="family" data-key="ta_details">
+            Details
+          </button>
+        </div>
+      </div>
+
+      <div class="modal" id="roomModal">
+        <div class="modal-content">
+          <span class="modal-close">&times;</span>
+          <h3 id="modalTitle"></h3>
+          <div id="modalDetails"></div>
+          <a href="#" class="btn-primary" data-key="rooms_book_room">
+            Book This Room
+          </a>
+        </div>
+      </div>
+    </section>
+      <!-- DOG SECTION -->
+    <section class="treatments-section">
+      <div class="treatments-container">
+        <div class="treatments-card" data-animate>
+          <h3 data-key="rooms_dog_title">Dog Friendly Stays</h3>
+
+          <p data-key="rooms_dog_desc1">
+            Dogs are welcome at Sunday Hotel Saarbrücken Süd, making it a convenient
+            choice for guests travelling with pets.
+          </p>
+
+          <p data-key="rooms_dog_desc2">
+            Nearby walking areas and outdoor spaces provide added comfort for pet owners.
+            Pet-friendly room options are available on request.
+          </p>
+        </div>
+      </div>
+    </section>
+       <!-- CTA SECTION -->
+    <section class="cta-section">
+      <div class="cta-container">
+        <h2 data-key="rooms_cta_title">Book Your Room</h2>
+
+        <p data-key="rooms_cta_desc">
+          Enjoy a comfortable stay at Sunday Hotel Saarbrücken Süd with easy
+          access to Saarbrücken city centre, motorway routes and the French border.
+        </p>
+
+        <p>
+          <a href="mailto:reservations.saarbruecken@hotelssunday.com">
+            reservations.saarbruecken@hotelssunday.com
+          </a>
+          |
+          <a href="tel:+490000000000">+49 000 000000</a>
+        </p>
+
+        <a href="#" class="btn-primary" data-key="book_now">Book Now</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-columns">
+        <div class="footer-column">
+          <a href="contact.html" class="footer-button" data-key="contact_us">Contact Us</a>
+          <address>
+            Sunday Hotel Saarbrücken Süd<br />
+            Zinzinger Str. 9<br />
+            66117 Saarbrücken, Germany<br />
+            <a href="tel:+490000000000">+49 000 000000</a><br />
+            <a href="mailto:reception.saarbruecken@hotelssunday.com">
+              reception.saarbruecken@hotelssunday.com
+            </a><br />
+            <a href="mailto:reservations.saarbruecken@hotelssunday.com">
+              reservations.saarbruecken@hotelssunday.com
+            </a>
+          </address>
+        </div>
+
+        <div class="footer-column">
+          <h4 data-key="quick_links">Quick Links</h4>
+
+          <ul>
+            <li><a href="rooms.html" data-key="footer_accommodation">Rooms</a></li>
+            <li><a href="dining.html" data-key="footer_spa">Dining</a></li>
+            <li><a href="group-stay.html" data-key="footer_group_stay">Group-Stay</a></li>
+            <li><a href="meetings.html" data-key="footer_gastro">Meetings & Events</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column newsletter">
+          <h4 data-key="newsletter">Newsletter</h4>
+          <form
+            action="https://formsubmit.co/reception.saarbruecken@hotelssunday.com"
+            method="POST"
+            class="newsletter-form"
+          >
+            <input
+              type="email"
+              name="email"
+              placeholder="Your email address"
+              required
+              aria-label="Your Email"
+              data-key-placeholder="newsletter_placeholder"
+            />
+            <button
+              class="btn"
+              type="submit"
+              aria-label="Subscribe to Newsletter"
+              data-key="subscribe"
+            >
+              Subscribe
+            </button>
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_subject" value="New Newsletter Signup!" />
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-key="footer_copy">
+          © 2026 Sunday Hotel Saarbrücken Süd.
+       
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="rooms.js"></script>
+  </body>
+</html>
