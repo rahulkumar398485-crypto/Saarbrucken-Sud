@@ -25,7 +25,7 @@
   "hero_subtitle": "Komfortable Aufenthalte. Smartes Reisen. Entdecken Sie Saarbrücken mit Sunday.",
   "hero_cta": "Aufenthalt buchen",
 
-  "hero_slide2_title": "Geräumige Zimmer & Suiten",
+  "hero_slide2_title": "Geräumige Zimmer ",
   "hero_slide2_desc": "Komfortable Betten, kostenloses WLAN, Schreibtische und moderne Ausstattung.",
   "hero_slide2_cta": "Zimmer ansehen",
 
@@ -33,7 +33,13 @@
   "hero_slide3_desc": "Genießen Sie Frühstück, regionale und internationale Küche sowie Optionen für Gruppen.",
   "hero_slide3_cta": "Gastronomie entdecken",
 
-  "quote_text": "Eine smarte und komfortable Basis für Geschäftsreisen, Gruppen, Zwischenstopps und Städtereisen in Saarbrücken.",
+  "alt_meetings_events": "Tagungen und Veranstaltungen",
+
+  "hero_slide4_title": "Tagungen & Veranstaltungen in Saarbrücken",
+  "hero_slide4_desc": "Flexible Einrichtungen für Meetings, Firmenveranstaltungen, Busreisen und Gruppen – mit Platz für größere Veranstaltungen mit bis zu 250 Personen.",
+  "hero_slide4_cta": "Veranstaltung planen",
+
+  "quote_text": "Eine smarte und komfortable Basis für Geschäftsreisen, Meetings, Veranstaltungen, Gruppen, Zwischenstopps und Städtereisen in Saarbrücken.",
 
   "section_highlights": "Highlights",
   "highlight_rooms": "Zimmer",
@@ -55,7 +61,7 @@
 
   "section_wellness": "Gastronomie",
   "wellness_title": "Frühstück, Restaurant & Lounge",
-  "wellness_desc": "Beginnen Sie den Tag mit einem reichhaltigen kontinentalen Frühstücksbuffet mit warmen und kalten Speisen. Das entspannte Restaurant bietet internationale und regionale Küche, während Lounge und Bar ideal für Drinks am Abend und informelle Treffen sind.",
+  "wellness_desc": "Beginnen Sie den Tag mit einem reichhaltigen amerikanischen Frühstücksbuffet mit warmen und kalten Speisen. Das entspannte Restaurant bietet internationale und regionale Küche, während Lounge und Bar ideal für Drinks am Abend und informelle Treffen sind.",
   "explore_wellness": "Gastronomie entdecken",
 
   "section_explore": "Saarbrücken entdecken",
@@ -91,7 +97,7 @@
   "alt_room": "Komfortables Gästezimmer",
 
   "about_guest_title": "Ideal für Geschäftsreisen, Gruppen und Zwischenstopps",
-  "about_guest_desc": "Ob Geschäftsreise, Städtereise oder Zwischenstopp – Gäste genießen eine entspannte Atmosphäre sowie schnellen Zugang zum Stadtzentrum von Saarbrücken, zur Region Saarland und zur nahegelegenen französischen Grenze.",
+  "about_guest_desc": "Ob für Geschäftsreisen, einen Städtetrip oder einen Zwischenstopp – Gäste genießen eine entspannte Atmosphäre sowie eine hervorragende Anbindung an das Saarbrücker Stadtzentrum, das Saarland und die nahegelegene französische Grenze. Das Hotel bietet zudem flexible Einrichtungen für Meetings, Firmenveranstaltungen, Busreisen und Gruppenaufenthalte sowie maßgeschneiderte Catering- und Unterkunftslösungen auf Anfrage.",
 
   "about_location_label": "Lage",
   "about_location_title": "Saarbrücken, Deutschland",
@@ -121,10 +127,10 @@
   "about_val1_desc": "Komfortable Zimmer mit gemütlichen Betten, kostenlosem WLAN, Flachbildfernseher, Schreibtisch, modernen Badezimmern und großzügigen Grundrissen.",
 
   "about_val2_title": "Gastronomie & Frühstück",
-  "about_val2_desc": "Genießen Sie ein reichhaltiges kontinentales Frühstücksbuffet, entspanntes Restaurant-Ambiente, Halbpension und Angebote für Gruppen.",
+  "about_val2_desc": "Genießen Sie ein reichhaltiges amerikanisches Frühstücksbuffet, entspanntes Restaurant-Ambiente, Halbpension und Angebote für Gruppen.",
 
   "about_val3_title": "Tagungen & Gruppen",
-  "about_val3_desc": "Flexible Einrichtungen für kleine Meetings, Gruppenaufenthalte, Busreisen und Firmenveranstaltungen inklusive Catering auf Anfrage.",
+  "about_val3_desc": "Flexible Einrichtungen für Große Meetings, Gruppenaufenthalte, Busreisen und Firmenveranstaltungen inklusive Catering auf Anfrage.",
 
   "about_val4_title": "Haustierfreundliches Hotel",
   "about_val4_desc": "Hunde sind willkommen. In der Nähe befinden sich Spazierwege und Außenbereiche für einen angenehmen Aufenthalt mit Haustieren.",
@@ -162,10 +168,10 @@
   "gastro_cta": "Gastronomie entdecken",
 
   "gastro_overview_title": "Ein einladendes Gastronomie-Erlebnis",
-  "gastro_overview_desc": "Das Sunday Hotel Saarbrücken Süd bietet entspannte und einladende Gastronomie für Einzelgäste, Geschäftsreisende und Gruppen. Genießen Sie internationale und regionale Küche, ein reichhaltiges kontinentales Frühstücksbuffet, Halbpension sowie eine komfortable Lounge und Bar für informelle Treffen oder Drinks am Abend.",
+  "gastro_overview_desc": "Das Sunday Hotel Saarbrücken Süd bietet entspanntes und einladendes Dining für Individualgäste, Geschäftsreisende und Gruppen. Genießen Sie internationale und regionale Küche, ein reichhaltiges amerikanisches Frühstücksbuffet, Halbpensionsoptionen sowie eine komfortable Lounge und Bar für informelle Meetings oder einen Drink am Abend.",
 
   "gastro_rest1_title": "Frühstücksbuffet",
-  "gastro_rest1_desc": "Starten Sie den Tag mit einem reichhaltigen kontinentalen Frühstücksbuffet mit warmen und kalten Speisen, das täglich serviert wird.",
+  "gastro_rest1_desc": "Starten Sie den Tag mit einem reichhaltigen amerikanischen Frühstücksbuffet mit warmen und kalten Speisen, das täglich serviert wird.",
   "gastro_rest1_time": "Täglich serviert",
 
   "gastro_rest2_title": "Restaurant",
@@ -325,7 +331,7 @@
   "pool_family_text": "Eine angenehme Freizeitmöglichkeit für Familien, die während der Saison im Hotel übernachten.",
 
   "pool_stay_title": "Komfortabler Hotelaufenthalt",
-  "pool_stay_text": "Verbinden Sie Poolzeit mit geräumigen Zimmern, Gastronomie, kostenfreien Parkplätzen und schneller Anbindung an Saarbrücken.",
+  "pool_stay_text": "Verbinden Sie Poolzeit mit geräumigen Zimmern, Gastronomie und schneller Anbindung an Saarbrücken.",
 
   "details_btn": "Details",
 
@@ -338,7 +344,7 @@
 
   "pool_cta_btn": "Aufenthalt buchen",
   "groups_meta_title": "Gruppenaufenthalte | Sunday Hotel Saarbrücken Süd",
-  "groups_meta_description": "Planen Sie Gruppenaufenthalte, Busreisen und Geschäftsreisen im Sunday Hotel Saarbrücken Süd mit geräumigen Zimmern, Halbpension, kostenlosen Parkplätzen und schneller Anbindung an das Stadtzentrum von Saarbrücken.",
+  "groups_meta_description": "Planen Sie Gruppenaufenthalte, Busreisen und Geschäftsreisen im Sunday Hotel Saarbrücken Süd mit geräumigen Zimmern, Halbpension und schneller Anbindung an das Stadtzentrum von Saarbrücken.",
 
   "groups_hero_title": "Gruppenaufenthalte",
   "groups_hero_text": "Komfortable Gruppenunterkünfte für Busreisen, Geschäftsreisen und Zwischenstopps.",
@@ -346,7 +352,7 @@
 
   "groups_overview_label": "Gruppen",
   "groups_overview_title": "Ein praktischer Ausgangspunkt für Gruppenreisen",
-  "groups_overview_text": "Das Sunday Hotel Saarbrücken Süd ist ideal für Geschäftsreisende, Gruppen und Durchreisende. Mit geräumigen Zimmern, Halbpension und Gruppenverpflegung, kostenlosen Parkplätzen sowie schneller Anbindung an das Stadtzentrum von Saarbrücken, Autobahnrouten und die französische Grenze ist das Hotel eine bequeme Basis für organisierte Aufenthalte.",
+  "groups_overview_text": "Das Sunday Hotel Saarbrücken Süd ist ideal für Geschäftsreisende, Gruppen und Durchreisende. Mit geräumigen Zimmern, Halbpension und Gruppenverpflegung sowie schneller Anbindung an das Stadtzentrum von Saarbrücken, Autobahnrouten und die französische Grenze ist das Hotel eine bequeme Basis für organisierte Aufenthalte.",
 
   "groups_activities_label": "Gruppeneinrichtungen",
   "groups_activities_title": "Alles, was Gruppen brauchen",
@@ -358,7 +364,7 @@
   "groups_card2_text": "Gruppenverpflegung und Halbpension sind für Busreisen, Geschäftsgruppen und organisierte Freizeitaufenthalte verfügbar.",
 
   "groups_card3_title": "Tagungen & Events",
-  "groups_card3_text": "Flexible Einrichtungen für kleine Meetings, Firmenveranstaltungen und Gruppenbesprechungen mit individuellem Catering auf Anfrage.",
+ "groups_card3_text": "Flexible Einrichtungen für große Meetings und Veranstaltungen mit bis zu 250 Personen sowie Firmenveranstaltungen und Gruppenbesprechungen mit individuellem Catering auf Anfrage.",
 
   "groups_outdoors_label": "Vorteile für Gruppen",
 
@@ -372,20 +378,20 @@
   "groups_cta_text": "Kontaktieren Sie uns für Gruppenunterkünfte, Busreisen, Halbpension, Unterstützung bei Meetings und individuelle Gruppenarrangements.",
   "groups_cta_btn": "Gruppenanfrage",
   "events_meta_title": "Tagungen & Veranstaltungen | Sunday Hotel Saarbrücken Süd",
-  "events_meta_description": "Veranstalten Sie kleine Meetings, Gruppenaufenthalte, Busreisen, Firmenevents und saisonale Feiern im Sunday Hotel Saarbrücken Süd.",
+  "events_meta_description": "Veranstalten Sie große Meetings, Gruppenaufenthalte, Busreisen, Firmenevents und saisonale Feiern im Sunday Hotel Saarbrücken Süd.",
 
   "events_hero_title": "Tagungen & Veranstaltungen",
   "events_hero_text": "Flexible Räume für Meetings, Gruppen, Busreisen und Firmenevents.",
   "events_hero_btn": "Räume entdecken",
 
   "events_overview_title": "Praktische Veranstaltungslösungen in Saarbrücken Süd",
-  "events_overview_text1": "Das Sunday Hotel Saarbrücken Süd bietet flexible Einrichtungen für kleine Meetings, Gruppenaufenthalte, Busreisen und Firmenveranstaltungen. Mit komfortablen Unterkünften, gastronomischen Angeboten und günstiger Lage nahe Autobahnrouten und der französischen Grenze ist das Hotel eine praktische Wahl für Geschäfts- und Freizeitgruppen.",
+  "events_overview_text1": "Das Sunday Hotel Saarbrücken Süd bietet flexible Einrichtungen für große Meetingräume, Gruppenaufenthalte, Busreisen und Firmenveranstaltungen. Mit komfortablen Unterkünften, gastronomischen Angeboten und günstiger Lage nahe Autobahnrouten und der französischen Grenze ist das Hotel eine praktische Wahl für Geschäfts- und Freizeitgruppen.",
   "events_overview_text2": "Individuelle Catering- und Unterkunftslösungen sind auf Anfrage verfügbar und erleichtern die Planung von Meetings, Gruppenverpflegung, Halbpension und saisonalen Veranstaltungen.",
 
   "events_spaces_label": "Veranstaltungsräume",
 
-  "events_space1_title": "Kleine Meetings",
-  "events_space1_text": "Flexible Meetingeinrichtungen für Geschäftsgespräche, Schulungen, Teammeetings und Firmenbesprechungen.",
+  "events_space1_title": "Große Meetingräume",
+  "events_space1_text": "Flexible Meetingeinrichtungen für Geschäftsgespräche, Schulungen, Teammeetings und Firmenveranstaltungen mit bis zu 250 Personen.",
 
   "events_space2_title": "Gruppenverpflegung",
   "events_space2_text": "Halbpension und Gruppenverpflegung für Busreisen, Firmengruppen, Freizeitgruppen und organisierte Aufenthalte.",
@@ -396,7 +402,7 @@
   "events_facilities_label": "Einrichtungen",
 
   "events_amenity1_title": "Business-Grundausstattung",
-  "events_amenity1_text": "Praktische Einrichtungen für kleine Meetings, Geschäftsreisende und Gruppenplanung.",
+  "events_amenity1_text": "Praktische Einrichtungen für große Meetings mit bis zu 250 Personen, Geschäftsreisende und Gruppenplanung.",
 
   "events_amenity2_title": "Komfortable Zimmer",
   "events_amenity2_text": "Geräumige Zimmer mit kostenlosem WLAN, Flachbildfernseher, Schreibtisch und modernen Badezimmern.",
@@ -404,15 +410,15 @@
   "events_amenity3_title": "Catering & Gastronomie",
   "events_amenity3_text": "Individuelles Catering, Frühstück, Halbpension und Gruppenverpflegung auf Anfrage verfügbar.",
 
-  "events_amenity4_title": "Kostenlose Parkplätze",
-  "events_amenity4_text": "Kostenlose Parkplätze und günstige Autobahnanbindung erleichtern die Anreise für Geschäftsreisende, Gruppen und Durchreisende.",
+  "events_amenity4_title": "Parkplätze",
+  "events_amenity4_text": "Parkplätze und günstige Autobahnanbindung erleichtern die Anreise für Geschäftsreisende, Gruppen und Durchreisende.",
 
   "events_capacity_label": "Planungsunterstützung",
   "events_table_col1": "Veranstaltungsart",
   "events_table_col2": "Geeignet für",
   "events_table_col3": "Verfügbare Unterstützung",
 
-  "events_table_row1_type": "Kleine Meetings",
+  "events_table_row1_type": "Große Meetings",
   "events_table_row1_for": "Geschäftsreisende und Firmenteams",
   "events_table_row1_support": "Raumaufbau und Catering auf Anfrage",
 
@@ -436,7 +442,7 @@
   "events_package2_title": "Gruppenaufenthalt-Paket",
   "events_package2_item1": "Unterkunft für Gruppen und Busreisen",
   "events_package2_item2": "Halbpension und Gruppenverpflegung",
-  "events_package2_item3": "Kostenlose Parkplätze für bequeme Anreise",
+  "events_package2_item3": "Parkplätze für bequeme Anreise",
 
   "events_package3_title": "Saisonales Veranstaltungspaket",
   "events_package3_item1": "Festliche Menüs und saisonale Angebote",

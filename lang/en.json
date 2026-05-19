@@ -26,15 +26,20 @@
   "hero_subtitle": "Comfortable Stays. Smart Travel. Discover Saarbrücken with Sunday.",
   "hero_cta": "Book Your Stay",
 
-  "hero_slide2_title": "Spacious Rooms & Suites",
+  "hero_slide2_title": "Spacious Rooms ",
   "hero_slide2_desc": "Comfortable bedding, free Wi-Fi, workspace desks and modern amenities.",
   "hero_slide2_cta": "View Rooms",
 
   "hero_slide3_title": "Dining for Every Journey",
   "hero_slide3_desc": "Enjoy breakfast, regional and international cuisine, and group dining options.",
   "hero_slide3_cta": "Discover Dining",
+  "alt_meetings_events": "Meetings and Events",
 
-  "quote_text": "A smart and comfortable base for business, groups, transit stays and city breaks in Saarbrücken.",
+  "hero_slide4_title": "Meetings & Events in Saarbrücken",
+  "hero_slide4_desc": "Flexible facilities for meetings, corporate events, coach tours and groups, with space for larger meetings of up to 250 pax.",
+  "hero_slide4_cta": "Plan Your Event",
+
+  "quote_text": "A smart and comfortable base for business, meetings, events, groups, transit stays and city breaks in Saarbrücken.",
 
   "section_highlights": "Highlights",
   "highlight_rooms": "Rooms",
@@ -56,7 +61,7 @@
 
   "section_wellness": "Dining",
   "wellness_title": "Breakfast, Restaurant & Lounge",
-  "wellness_desc": "Start the day with a rich continental breakfast buffet with hot and cold selections. The relaxed restaurant offers international and regional cuisine, while the lounge and bar are ideal for evening drinks and informal meetings.",
+  "wellness_desc": "Start the day with a rich American breakfast buffet with hot and cold selections. The relaxed restaurant offers international and regional cuisine, while the lounge and bar are ideal for evening drinks and informal meetings.",
   "explore_wellness": "Explore Dining",
 
   "section_explore": "Explore Saarbrücken",
@@ -92,7 +97,7 @@
   "alt_room": "Comfortable Guest Room",
 
   "about_guest_title": "Made for Business, Groups and Stopovers",
-  "about_guest_desc": "Whether travelling for work, a city break or a stopover, guests can enjoy a relaxed atmosphere and easy access to Saarbrücken city centre, the surrounding Saarland region and the nearby French border.",
+  "about_guest_desc": "Whether travelling for work, a city break or a stopover, guests can enjoy a relaxed atmosphere and easy access to Saarbrücken city centre, the surrounding Saarland region and the nearby French border. The hotel also offers flexible facilities for meetings, corporate gatherings, coach tours and group stays, with tailored catering and accommodation solutions available upon request.",
 
   "about_location_label": "Location",
   "about_location_title": "Saarbrücken, Germany",
@@ -122,10 +127,10 @@
   "about_val1_desc": "Comfortable rooms with bedding, free Wi-Fi, flat-screen TV, workspace desk, modern bathroom amenities and spacious layouts.",
 
   "about_val2_title": "Dining & Breakfast",
-  "about_val2_desc": "Enjoy a rich continental breakfast buffet, relaxed restaurant dining, half-board options and group dining facilities.",
+  "about_val2_desc": "Enjoy a rich American breakfast buffet, relaxed restaurant dining, half-board options and group dining facilities.",
 
   "about_val3_title": "Meetings & Groups",
-  "about_val3_desc": "Flexible facilities for small meetings, group stays, coach tours and corporate events, with catering solutions on request.",
+  "about_val3_desc": "Flexible facilities for large meetings, group stays, coach tours and corporate events, with catering solutions on request.",
 
   "about_val4_title": "Pet-Friendly Hotel",
   "about_val4_desc": "Dogs are welcome, with nearby walking areas and outdoor spaces for added comfort during pet-friendly stays.",
@@ -163,10 +168,10 @@
   "gastro_cta": "View Dining Options",
 
   "gastro_overview_title": "A Welcoming Dining Experience",
-  "gastro_overview_desc": "Sunday Hotel Saarbrücken Süd offers relaxed and welcoming dining for individual guests, business travellers and groups. Enjoy international and regional cuisine, a rich continental breakfast buffet, half-board options and a comfortable lounge and bar for informal meetings or evening drinks.",
+  "gastro_overview_desc": "Sunday Hotel Saarbrücken Süd offers relaxed and welcoming dining for individual guests, business travellers and groups. Enjoy international and regional cuisine, a rich American breakfast buffet, half-board options and a comfortable lounge and bar for informal meetings or evening drinks.",
 
   "gastro_rest1_title": "Breakfast Buffet",
-  "gastro_rest1_desc": "Start your day with a rich continental breakfast buffet featuring hot and cold selections served daily.",
+  "gastro_rest1_desc": "Start your day with a rich American breakfast buffet featuring hot and cold selections served daily.",
   "gastro_rest1_time": "Served daily",
 
   "gastro_rest2_title": "Restaurant",
@@ -328,7 +333,7 @@
   "pool_family_text": "A pleasant leisure option for families staying at the hotel during the season.",
 
   "pool_stay_title": "Comfortable Hotel Stay",
-  "pool_stay_text": "Combine pool time with spacious rooms, dining options, free parking and easy access to Saarbrücken.",
+  "pool_stay_text": "Combine pool time with spacious rooms, dining options and easy access to Saarbrücken.",
 
   "details_btn": "Details",
 
@@ -342,7 +347,7 @@
   "pool_cta_btn": "Book Your Stay",
   
   "groups_meta_title": "Group Stays | Sunday Hotel Saarbrücken Süd",
-  "groups_meta_description": "Plan group stays, coach tours and corporate travel at Sunday Hotel Saarbrücken Süd with spacious rooms, half-board dining, free parking and easy access to Saarbrücken city centre.",
+  "groups_meta_description": "Plan group stays, coach tours and corporate travel at Sunday Hotel Saarbrücken Süd with spacious rooms, half-board dining and easy access to Saarbrücken city centre.",
 
   "groups_hero_title": "Group Stays",
   "groups_hero_text": "Comfortable group accommodation for coach tours, corporate travel and transit guests.",
@@ -350,7 +355,7 @@
 
   "groups_overview_label": "Groups",
   "groups_overview_title": "A Practical Base for Group Travel",
-  "groups_overview_text": "Sunday Hotel Saarbrücken Süd is ideal for business travellers, groups and transit guests. With spacious rooms, half-board and group dining facilities, free parking and easy access to Saarbrücken city centre, motorway routes and the French border, the hotel is a convenient base for organised stays.",
+  "groups_overview_text": "Sunday Hotel Saarbrücken Süd is ideal for business travellers, groups and transit guests. With spacious rooms, half-board and group dining facilities and easy access to Saarbrücken city centre, motorway routes and the French border, the hotel is a convenient base for organised stays.",
 
   "groups_activities_label": "Group Facilities",
   "groups_activities_title": "Everything Groups Need",
@@ -362,7 +367,7 @@
   "groups_card2_text": "Group dining and half-board options are available for coach tours, business groups and organised leisure stays.",
 
   "groups_card3_title": "Meetings & Events",
-  "groups_card3_text": "Flexible facilities for small meetings, corporate events and group briefings, with tailored catering on request.",
+  "groups_card3_text": "Flexible facilities for large meetings of up to 250 pax, corporate events and group briefings, with tailored catering on request.",
 
   "groups_outdoors_label": "Group Benefits",
 
@@ -383,13 +388,13 @@
   "events_hero_btn": "Explore Spaces",
 
   "events_overview_title": "Practical Event Solutions in Saarbrücken Süd",
-  "events_overview_text1": "Sunday Hotel Saarbrücken Süd offers flexible facilities for small meetings, group stays, coach tours and corporate events. With comfortable accommodation, dining options and convenient access near motorway routes and the French border, the hotel is a practical choice for business and leisure groups.",
+  "events_overview_text1": "Sunday Hotel Saarbrücken Süd offers flexible facilities for large meetings rooms, group stays, coach tours and corporate events. With comfortable accommodation, dining options and convenient access near motorway routes and the French border, the hotel is a practical choice for business and leisure groups.",
   "events_overview_text2": "Tailored catering and accommodation solutions are available upon request, making it easy to plan meetings, group dining, half-board arrangements and seasonal gatherings.",
 
   "events_spaces_label": "Event Spaces",
 
-  "events_space1_title": "Small Meetings",
-  "events_space1_text": "Flexible meeting facilities for business discussions, training sessions, team meetings and corporate appointments.",
+  "events_space1_title": "Large Meeting Rooms",
+  "events_space1_text": "Flexible meeting facilities for business discussions, training sessions, team meetings and corporate events of up to 250 pax.",
 
   "events_space2_title": "Group Dining",
   "events_space2_text": "Half-board and group dining options for coach tours, corporate groups, leisure groups and organised stays.",
@@ -400,7 +405,7 @@
   "events_facilities_label": "Facilities",
 
   "events_amenity1_title": "Business Essentials",
-  "events_amenity1_text": "Practical facilities for small meetings, corporate guests and group planning.",
+  "events_amenity1_text": "Practical facilities for large meetings of up to 250 pax, corporate guests and group planning.",
 
   "events_amenity2_title": "Comfortable Rooms",
   "events_amenity2_text": "Spacious rooms with free Wi-Fi, flat-screen TV, workspace desk and modern bathroom amenities.",
@@ -408,15 +413,15 @@
   "events_amenity3_title": "Catering & Dining",
   "events_amenity3_text": "Tailored catering, breakfast, half-board and group dining solutions available upon request.",
 
-  "events_amenity4_title": "Free Parking",
-  "events_amenity4_text": "Free parking and convenient motorway access make arrivals easier for business travellers, groups and transit guests.",
+  "events_amenity4_title": "Parking",
+  "events_amenity4_text": "Parking and convenient motorway access make arrivals easier for business travellers, groups and transit guests.",
 
   "events_capacity_label": "Planning Support",
   "events_table_col1": "Event Type",
   "events_table_col2": "Suitable For",
   "events_table_col3": "Support Available",
 
-  "events_table_row1_type": "Small Meetings",
+  "events_table_row1_type": "Large Meetings",
   "events_table_row1_for": "Business travellers and corporate teams",
   "events_table_row1_support": "Room setup and catering on request",
 
@@ -440,7 +445,7 @@
   "events_package2_title": "Group Stay Package",
   "events_package2_item1": "Accommodation for groups and coach tours",
   "events_package2_item2": "Half-board and group dining facilities",
-  "events_package2_item3": "Free parking for convenient arrivals",
+  "events_package2_item3": "Parking for convenient arrivals",
 
   "events_package3_title": "Seasonal Event Package",
   "events_package3_item1": "Festive menus and seasonal offers",
